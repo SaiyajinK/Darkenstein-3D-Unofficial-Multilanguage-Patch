@@ -41,6 +41,7 @@
 | 📁 External Files | Editable JSON translation files |
 | 🔄 Language Selection | Integrated in-game language selector |
 | 🛡️ Backup & Restore | Backup and restoration of original game files |
+| ⏩ Skip Intro | Optionally skips most startup screens for faster access to the main menu |
 
 </p>
   <img width="700" height="1" src="https://via.placeholder.com/700x1/262626/262626">
