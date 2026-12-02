@@ -1,6 +1,7 @@
 <div align="center">
 
-### Darkenstein-3D-Unofficial-Multilanguage-Patch
+### Darkenstein-3D-Unofficial-Multilanguage-Patch-and-Skip-Intro-Mod
+
 <p>Unofficial translation patch for Darkenstein 3D game, expanding language support from 2 to <b>32 languages</b>.</p>
 
 </p>
@@ -111,7 +112,7 @@ Use the restoration option provided by the installer to restore the original gam
 <h3>👤 About :</h3>
 
 <p>
-Darkenstein-3D – Unofficial Multilanguage Patch is a free project designed to make Darkenstein-3D accessible to more players worldwide, without modifying the original game files.
+Darkenstein-3D – Unofficial Multilanguage Patch is a free project designed to make Darkenstein-3D accessible to more players worldwide, with automatic backup and restoration of the original game files.
 </p>
 
 </p>
