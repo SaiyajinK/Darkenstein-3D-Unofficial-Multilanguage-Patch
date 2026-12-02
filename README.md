@@ -21,8 +21,8 @@
 <a href="https://ko-fi.com/saiyajink">
 <img src="https://img.shields.io/badge/Ko--fi-FF5E5B?style=flat&labelColor=262626&color=FF5E5B&logo=kofi&logoColor=FFFFFF"></a>
 &nbsp;
-<a href="https://github.com/SaiyajinK/Darkenstein-3D-Unofficial-Multilanguage-Patch">
-<img src="https://img.shields.io/github/stars/SaiyajinK/Darkenstein-3D-Unofficial-Multilanguage-Patch?style=flat&label=%E2%98%85&logo=github&color=FFD43B&labelColor=262626&logoColor=FFFFFF"></a>
+<a href="https://github.com/SaiyajinK/Darkenstein-3D-Unofficial-Multilanguage-Patch-and-Skip-Intro-Mod">
+<img src="https://img.shields.io/github/stars/SaiyajinK/Darkenstein-3D-Unofficial-Multilanguage-Patch-and-Skip-Intro-Mod?style=flat&label=%E2%98%85&logo=github&color=FFD43B&labelColor=262626&logoColor=FFFFFF"></a>
 </p>
 
 </p>
