@@ -69,7 +69,7 @@
 | 6️⃣ | Select your preferred language in the game settings <br>(`Accessibility` > `language options`) |
 
 
-💡 <ins>NOTE</ins> : Functional with the following version : `Darkenstein 3D Trampage total v1.0.1`<br>
+💡 <ins>NOTE</ins> : Functional with the following version : `Darkenstein 3D Total Trampage v1.0.1`<br>
 > Does not work with the free version.
 
 </p>
